@@ -1,0 +1,9 @@
+{
+  "tools": [
+    {
+      "name": "orbit_esim_readiness",
+      "description": "Return a fixed synthetic eSIM readiness status for Orbit Mobile.",
+      "inputSchema": {"type": "object", "properties": {}, "additionalProperties": false}
+    }
+  ]
+}

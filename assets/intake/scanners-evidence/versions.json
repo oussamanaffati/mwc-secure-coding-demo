@@ -1,0 +1,44 @@
+{
+  "python": "3.12.15",
+  "packages": {
+    "cisco-ai-skill-scanner": "2.3.2",
+    "cisco-ai-mcp-scanner": "4.8.7",
+    "cisco-aibom": "1.10.1"
+  },
+  "network_guard": "seccomp; IPv4, IPv6 and Unix socket creation checked",
+  "runs": {
+    "skill": {
+      "command": [
+        "skill-scanner",
+        "scan",
+        "orbit-esim-readiness-control",
+        "--format",
+        "json"
+      ],
+      "exit_code": 0
+    },
+    "mcp": {
+      "command": [
+        "mcp-scanner",
+        "--analyzers",
+        "yara",
+        "--format",
+        "raw",
+        "--server-url",
+        "https://offline.invalid/",
+        "static",
+        "--tools",
+        "orbit-esim-tools.json"
+      ],
+      "exit_code": 0
+    },
+    "aibom": {
+      "command": [
+        "python",
+        "-I",
+        "scanners_aibom.py"
+      ],
+      "exit_code": 0
+    }
+  }
+}

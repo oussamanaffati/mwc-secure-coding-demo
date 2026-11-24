@@ -1,0 +1,7 @@
+out/
+.cache/
+.scanners/
+.venv*/
+__pycache__/
+*.py[cod]
+.env

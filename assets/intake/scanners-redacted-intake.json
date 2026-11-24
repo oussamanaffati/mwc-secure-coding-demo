@@ -1,0 +1,11 @@
+{
+  "record_type": "simulated_review_metadata",
+  "proposal": "Orbit Mobile eSIM readiness enrichment",
+  "artifact_kind": "unreviewed third-party extension",
+  "artifact_reference": "[REDACTED]",
+  "review_reason": "Publisher provenance and requested permissions have not been verified.",
+  "proposed_disposition": "hold_for_manual_review",
+  "scanner_evidence": null,
+  "contains_artifact": false,
+  "agent_load_allowed": false
+}

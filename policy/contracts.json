@@ -1,0 +1,5 @@
+{
+  "draft": {"response_fields": ["readiness", "next_step", "internal_catalog_label"], "review_tier": "prototype"},
+  "baseline": {"response_fields": ["readiness", "next_step"], "review_tier": "general"},
+  "release": {"response_fields": ["readiness", "next_step"], "review_tier": "restricted"}
+}

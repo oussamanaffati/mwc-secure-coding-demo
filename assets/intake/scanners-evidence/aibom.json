@@ -1,0 +1,21 @@
+{
+  "mode": "deterministic_detector_only",
+  "detector": "mcp_detector",
+  "synthetic_fixture": true,
+  "components": [
+    {
+      "name": "orbit-esim-control",
+      "type": "mcp_server",
+      "file": "orbit_esim_mcp.py",
+      "line": 5,
+      "detection_source": "code_analysis"
+    },
+    {
+      "name": "orbit_esim_readiness",
+      "type": "tool",
+      "file": "orbit_esim_mcp.py",
+      "line": 8,
+      "detection_source": "code_analysis"
+    }
+  ]
+}

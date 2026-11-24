@@ -1,0 +1,23 @@
+{
+  "server_url": "https://offline.invalid/",
+  "scan_results": [
+    {
+      "status": "completed",
+      "is_safe": true,
+      "findings": {
+        "yara_analyzer": {
+          "severity": "SAFE",
+          "threat_names": [],
+          "threat_summary": "No threats detected",
+          "total_findings": 0
+        }
+      },
+      "tool_name": "orbit_esim_readiness",
+      "tool_description": "Return a fixed synthetic eSIM readiness status for Orbit Mobile.",
+      "item_type": "tool"
+    }
+  ],
+  "requested_analyzers": [
+    "yara"
+  ]
+}

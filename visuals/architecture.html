@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
+<title>Orbit Mobile · Secure release architecture</title>
+<style>
+:root{color-scheme:dark;background:#08131b;color:#edf8fd;font-family:'Trebuchet MS',Arial,sans-serif}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center}
+main{width:min(100%,calc(100vh * 16 / 9));margin:auto} svg{display:block;width:100%;height:auto}
+text{fill:#edf8fd}.muted{fill:#a9c0cb}.mono{font-family:Consolas,'Liberation Mono',monospace;letter-spacing:1.6px}
+.eyebrow{font-size:19px;font-weight:700}.subtitle{font-size:24px}.title{font-size:62px;font-weight:700;letter-spacing:-2px}
+.heading{font-size:34px;font-weight:700}.stage{font-size:28px;font-weight:700}.body{font-size:21px}.cyan{fill:#72e5f3}.gold{fill:#ffcd7b}
+.card{fill:#122a36;stroke:#376271;stroke-width:2}.boundary{fill:#0c202b;stroke:#376271;stroke-width:2}
+.optional{fill:#1c2329;stroke:#c79d60;stroke-width:2;stroke-dasharray:8 7}
+.flow{fill:none;stroke:#72e5f3;stroke-width:3;marker-end:url(#arrow)}
+@media(max-width:700px){body{display:block}main{width:100%;overflow-x:auto}svg{min-width:760px}}
+@media print{@page{size:landscape;margin:0}main{width:100%;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<main aria-label="Offline architecture illustration">
+<svg viewBox="0 0 1600 900" role="img" aria-labelledby="title summary" xmlns="http://www.w3.org/2000/svg">
+<title id="title">Orbit Mobile: from eSIM readiness spec to release evidence</title>
+<desc id="summary">The deterministic local demo checks inert intake metadata, specifies the eSIM readiness card, builds and gates the release, and regression-tests it. Observed test evidence becomes an earlier check in the next build. Outside that run, optional real scanners use benign controls only. Optional Antares or frontier model paths are not run. The declared inventory is not AI BOM product output; Athena and Akrites are external ecosystem initiatives.</desc>
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#19303b" stroke-width="1"/></pattern>
+  <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="7" markerHeight="7" orient="auto"><path d="m1 1 10 5-10 5 3-5Z" fill="#72e5f3"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#08131b"/><rect width="1600" height="900" fill="url(#grid)"/>
+<path d="M60 61h28m-14-14v28m1452-14h-28m14-14v28" stroke="#72e5f3" stroke-width="2"/>
+<text x="104" y="68" class="eyebrow mono cyan">MWC / ORBIT MOBILE</text>
+<text x="1490" y="68" text-anchor="end" class="eyebrow mono muted">ARCHITECTURE BRIEF</text>
+<text x="60" y="144" class="title">From spec to release evidence</text>
+<text x="62" y="188" class="subtitle muted">A fictional eSIM readiness card · No activation · No subscriber data</text>
+
+<rect x="60" y="228" width="1480" height="360" rx="18" class="boundary"/>
+<text x="92" y="269" class="eyebrow mono cyan">01 / LOCAL DEMO</text>
+<text x="1508" y="269" text-anchor="end" class="eyebrow mono muted">DETERMINISTIC · NO MODEL INFERENCE</text>
+
+<path d="M410 375h44M778 375h44M1146 375h44M1352 451v73H986v-68" class="flow"/>
+<rect x="90" y="305" width="320" height="146" rx="12" class="card"/>
+<text x="116" y="351" class="stage">Intake</text>
+<text x="116" y="387" class="body muted">Inert skill / MCP metadata</text><text x="116" y="418" class="body muted">Declared inventory</text>
+<rect x="458" y="305" width="320" height="146" rx="12" class="card"/>
+<text x="484" y="351" class="stage">Specify</text>
+<text x="484" y="387" class="body muted">Card behavior and rules</text><text x="484" y="418" class="body muted">Spec Kit / CodeGuard ideas</text>
+<rect x="826" y="305" width="320" height="146" rx="12" class="card"/>
+<text x="852" y="351" class="stage">Build &amp; PR gate</text>
+<text x="852" y="387" class="body muted">Reviewable policy decision</text><text x="852" y="418" class="body muted">Draft block / release pass</text>
+<rect x="1194" y="305" width="320" height="146" rx="12" class="card"/>
+<text x="1220" y="351" class="stage">Regression test</text>
+<text x="1220" y="387" class="body muted">Local before / after evidence</text><text x="1220" y="418" class="body muted">Foundry-inspired, spec only</text>
+<text x="1169" y="559" text-anchor="middle" class="body cyan">Observed gap → reviewed rule → earlier build check</text>
+
+<rect x="60" y="620" width="472" height="172" rx="14" class="optional"/>
+<text x="87" y="657" class="eyebrow mono gold">SEPARATE OPTIONAL RUN</text>
+<text x="87" y="700" class="heading">Real scanners</text>
+<text x="87" y="736" class="body muted">Benign controls only</text>
+<text x="87" y="765" class="body muted">Report actual results, if run</text>
+<rect x="563" y="620" width="536" height="172" rx="14" class="optional"/>
+<text x="590" y="657" class="eyebrow mono gold">ILLUSTRATIVE · NOT RUN</text>
+<text x="590" y="700" class="heading">Antares and/or frontier</text>
+<text x="590" y="736" class="body muted">Local open-weight leads and/or</text>
+<text x="590" y="765" class="body muted">separately approved frontier models</text>
+<rect x="1130" y="620" width="410" height="172" rx="14" class="optional"/>
+<text x="1157" y="657" class="eyebrow mono gold">EXTERNAL · NOT DEPLOYED</text>
+<text x="1157" y="700" class="heading">Athena / Akrites</text>
+<text x="1157" y="736" class="body muted">Open source remediation</text>
+<text x="1157" y="765" class="body muted">and coordinated disclosure</text>
+
+<line x1="60" y1="830" x2="1540" y2="830" stroke="#376271"/>
+<text x="60" y="867" class="body muted">Declared inventory ≠ Cisco AI BOM scanner output</text>
+<text x="1540" y="867" text-anchor="end" class="eyebrow mono cyan">OBSERVE → VERIFY → PREVENT</text>
+</svg>
+</main>
+</body>
+</html>
