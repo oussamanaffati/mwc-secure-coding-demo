@@ -1,0 +1,10 @@
+# Démo 2 — ton premier quart d’heure
+
+1. [Ouvre le PowerPoint](../presentations/02-SaaS-Orbit-Roaming.pptx). Les slides disent **Fais**, **Regarde**, **Dis**. Le PowerPoint ne lance rien.
+2. **Ne configure rien en production.** Vérifie d’abord [les licences et le poste de test](CONFIGURATION.md#1-préparer-et-décider-go--no-go). Il faut un tenant de test, une licence SIA Advantage (ou équivalent confirmé), des droits Duo/CII, une source d’identité de test, et un poste dont le trafic Web passe réellement par Secure Access. Les licences seules ne suffisent pas.
+3. **Configure une seule destination et un seul poste.** Suis [les clics pour le navigateur](CONFIGURATION.md#2-mettre-le-navigateur-derrière-le-swg), puis [la règle AI Guardrails](CONFIGURATION.md#3-configurer-les-deux-contrôles-séparément). Prépare [Duo et CII](CONFIGURATION.md#4-cii-et-duo--deux-preuves-didentité-hors-du-blocage-web) à l’avance : la remontée de données CII peut prendre plusieurs jours.
+4. **Répète une fois propre, une fois avec la valeur de test, puis une fois propre.** [Copie les prompts complets](CONFIGURATION.md#5-répéter-tourner-et-accepter). Le verdict doit être visible dans le navigateur **et** dans le journal. Fais-le deux fois avant de tourner. En cas de doute, reste en mode illustration : pas de fausse alerte Cisco.
+5. **Pour montrer les quatre consoles**, connecte [Cisco AI Defense à Secure Access](CONFIGURATION.md#7-montrer-aussi-la-console-cisco-ai-defense) avant le tournage. Sur scène, montre l’application découverte dans AI Defense et le blocage dans Secure Access ; aucune clé à coller devant le public.
+6. **Filme, puis remets le poste et le tenant à leur état initial.** [Conducteur 6:20](CONDUCTEUR.md) · [Retour arrière](CONFIGURATION.md#6-retour-arrière).
+
+Le chemin live utilise **AI Access / AI Guardrails dans Secure Access** pour l’IA publique ; il ne prétend pas déployer le produit AI Defense Runtime sur une application maison. Aucun serveur à créer pour le chemin principal. Le PAC et le certificat restent à préparer sur le poste de test.

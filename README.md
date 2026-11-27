@@ -1,5 +1,14 @@
 # Orbit Mobile · Une feature eSIM, quatre points de contrôle
 
+## Choisis ta démo
+
+| Démo | Téléchargement | Par où commencer |
+|---|---|---|
+| **1 · Open source — Carte eSIM** | [PowerPoint](presentations/01-Open-Source-Orbit-eSIM.pptx) · [ZIP projection sans installation](presentations/Pack-projection-open-source.zip) | [Guide pour copier-coller les commandes](docs/DEMARRER.md) |
+| **2 · SaaS payant — Incident roaming** | [PowerPoint](presentations/02-SaaS-Orbit-Roaming.pptx) | [Démarrage simple](commercial/COMMENCER.md) · [Configuration pas à pas](commercial/CONFIGURATION.md) · [Conducteur 6:20](commercial/CONDUCTEUR.md) · [Revue du scénario](commercial/REVUE.md) |
+
+Le lab eSIM fonctionne hors ligne. La démo roaming dépend de consoles et licences Cisco sur un **tenant de test** ; les slides ne sont pas des captures produit, et le kit ne configure aucun tenant automatiquement.
+
 Kit de tournage MWC : **6 min 20 s**, voix off anglaise, conduite technique en français. Un DevOps demande à un agent de coding une carte « eSIM readiness » pour l’application self-care d’un opérateur fictif. La carte fonctionne ; le contrat proposé contient un champ superflu, et le premier build accepté ne satisfait pas la politique de revue du staging. La dernière scène montre comment faire remonter le test post-build jusqu’au prochain build.
 
 ## Démarrer en une commande
