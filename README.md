@@ -10,7 +10,9 @@ Sur un poste Linux avec Bash et Python 3.10+ (WSL possible), depuis ce dossier :
 bash scripts/deploy.sh
 ```
 
-Ouvrir `out/demo.html` dans Chromium ou Firefox, en plein écran. Scènes 01–08, flèches gauche/droite et liens `#1` à `#8`. Garder `out/rehearsal.txt` pour le conducteur terminal. Le parcours principal ne nécessite ni réseau, ni GPU, ni clé, ni compte GitHub, ni service démarré. Le ZIP `out/release.zip` contient la fonction et le contrat, pas un service déployé. Rejouer le script pour remettre les sorties principales à l’état initial.
+Ouvrir `out/demo.html` dans Chromium ou Firefox, en plein écran. Scènes 01–08, flèches gauche/droite et liens `#1` à `#8`. Préouvrir `out/scanner-evidence.html` pour l’insert de la scène 02 : la page affiche les résultats réellement enregistrés sur les témoins bénins, sans relancer les scanners. Garder `out/rehearsal.txt` pour le conducteur terminal. Le parcours principal ne nécessite ni réseau, ni GPU, ni clé, ni compte GitHub, ni service démarré. Le ZIP `out/release.zip` contient la fonction et le contrat, pas un service déployé. Rejouer le script pour remettre les sorties principales à l’état initial.
+
+**Si tu n’as que 90 secondes pour répéter :** lance le script, ouvre le deck à `#1`, puis exécute `python3 demo.py test` et `python3 demo.py feedback`. Le résultat à retenir : une première version passe le build générique, échoue sur la politique de staging ; après revue, la règle correspondante bloque cette même version dès le prochain build.
 
 | Scène | Commande | Résultat à montrer |
 |---|---|---|
@@ -22,6 +24,8 @@ Ouvrir `out/demo.html` dans Chromium ou Firefox, en plein écran. Scènes 01–0
 | 6. Post-build | `python3 demo.py test` | Baseline FAIL en retail staging, release PASS |
 | 7. Feedback | `python3 demo.py feedback` | `ORBIT-ESIM-002` proposée, reprise en amont après décision humaine |
 | 8. Upstream | `python3 demo.py supply` | Akrites et Athena : coordination, correctifs et suivi auprès des mainteneurs |
+
+**Statut des preuves.** Le parcours Python et la voie scanners sur témoins bénins ont été exercés. AI BOM : détecteur MCP installé et exécuté, analyse complète non exécutée. CodeGuard : version officielle récupérée et vérifiée, pas d’exécution d’agent pendant la démo nominale. Foundry / Antares / Frontier : architecture illustrée et mini-harnais local, pas d’inférence. dCloud : procédure fournie, session distante à valider en répétition.
 
 Pour matérialiser des codes retour de CI sans lancer de CI distante :
 
