@@ -1,13 +1,15 @@
 # Orbit Mobile · Une feature eSIM, quatre points de contrôle
 
-**[▶ STEP BY STEP — ouvre, clique, copie](STEP-BY-STEP.md)** · Les deux démos sur une seule page. Aucun PowerPoint nécessaire.
+**[▶ STEP BY STEP — ouvre, clique, copie](STEP-BY-STEP.md)** · Aucun PowerPoint nécessaire.
+
+**Roaming :** [Scénario](commercial/SCENARIO.md) · [Schéma](commercial/architecture.svg) · [Vérifier le lab Cisco](commercial/VERIFIER-LE-LAB.md).
 
 ## Choisis ta démo
 
 | Démo | Téléchargement | Par où commencer |
 |---|---|---|
 | **1 · Open source — Carte eSIM** | [PowerPoint](presentations/01-Open-Source-Orbit-eSIM.pptx) · [ZIP projection sans installation](presentations/Pack-projection-open-source.zip) | [Guide pour copier-coller les commandes](docs/DEMARRER.md) |
-| **2 · SaaS payant — Incident roaming** | [PowerPoint](presentations/02-SaaS-Orbit-Roaming.pptx) | [Démarrage simple](commercial/COMMENCER.md) · [Configuration pas à pas](commercial/CONFIGURATION.md) · [Conducteur 6:20](commercial/CONDUCTEUR.md) · [Revue du scénario](commercial/REVUE.md) |
+| **2 · SaaS payant — Incident roaming** | [Répétition locale (simulation)](commercial/repetition.html) | [Vérifier le lab](commercial/VERIFIER-LE-LAB.md) · [Scénario 6:20](commercial/SCENARIO.md) · [Configuration détaillée](commercial/CONFIGURATION.md) |
 
 Le lab eSIM fonctionne hors ligne. La démo roaming dépend de consoles et licences Cisco sur un **tenant de test** ; les slides ne sont pas des captures produit, et le kit ne configure aucun tenant automatiquement.
 

@@ -11,3 +11,5 @@
 **Ce qui ferait évoluer la démo plus tard :** une variante agentic seulement après validation des droits, de l’inventaire agent/NHI et de l’autorisation par action dans le tenant. Pour le premier MWC, mieux vaut un vrai blocage simple qu’une chaîne de quatre intégrations supposées.
 
 **Feu vert scène :** A fournit une réponse sans identifiant ni délai inventé ; B génère le blocage attendu et une trace attribuable ; CII et Duo montrent des preuves authentiques et distinctes ; aucun réglage tenant ni affichage de secrets sur scène. Si une preuve manque, retirer cette promesse ou montrer le clip validé. Ne pas présenter les slides comme des captures Cisco.
+
+**Correction après revue de configuration :** le numéro de paiement synthétique ne garantit pas de correspondance AI Guardrails. On joue d’abord le marqueur exact avec Real Time DLP et on vérifie le journal **Web**, puis **DLP**, avant de filmer. Les anciens slides SaaS ne servent pas de conducteur ; suivre [le scénario à jour](SCENARIO.md).

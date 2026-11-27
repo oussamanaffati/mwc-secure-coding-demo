@@ -31,35 +31,31 @@ Attends **`OK`** et **`Ready`**. Dans ce même terminal, colle **une commande à
 
 ## 2. Incident roaming — Cisco SaaS
 
-**Avant de filmer : fais ces réglages une seule fois, sur un tenant et un poste de test.** Pas de changement sur le réseau de production. Si le lab est déjà prêt, saute à **[Sur scène](#sur-scène)**.
+À Barcelone, le téléphone d’un client capte, mais les données ne passent pas. Lina doit lui répondre. **A** ne contient que l’état public du réseau. **B** ajoute la note interne d’un ticket fictif. On veut bloquer la note, pas l’IA.
 
-| # | Ouvre / règle | C’est prêt quand… |
-|---|---|---|
-| 1 | **Secure Access → Admin → Subscription**. Vérifie SIA Advantage ou des droits équivalents. Dans **Secure → Policy → Data Loss Prevention Policy → Add Rule**, vérifie **AI Guardrails Rule** et **ChatGPT** comme destination. | Les deux options sont présentes. Sinon, ne tourne pas ce blocage. |
-| 2 | [Suis les 7 clics du guide réseau](commercial/CONFIGURATION.md#2-mettre-le-navigateur-derrière-le-swg) : un poste et un réseau de test, le PAC Cisco, le certificat, la règle `ORBIT-MWC-ALLOW-CHAT` et le journal Web. | **Monitor → Reports → Activity Search → Web** montre `chatgpt.com` et `ORBIT-MWC-ALLOW-CHAT`. |
-| 3 | [Crée la règle AI Guardrails](commercial/CONFIGURATION.md#a-ai-guardrails--le-garde-fou-ia-à-démontrer). Nom `ORBIT-MWC-AI-PRIVACY`, destination **ChatGPT**, direction **Prompt**, classification confidentialité avec détecteur carte de paiement. Teste d’abord en **Monitor**, puis passe en **Block** si le test B déclenche la bonne règle. | Le test A reçoit une réponse. Le test B déclenche **AI Guardrails / Blocked** dans le journal DLP. |
-| 4 | [Prépare Duo et Identity Intelligence](commercial/CONFIGURATION.md#4-cii-et-duo--deux-preuves-didentité-hors-du-blocage-web). Enrôle ton compte de test, puis ouvre sa fiche CII et vérifie ses sources. | Le journal Duo montre un MFA réussi. La fiche CII est prête ; ne montre que les sources ou comptes réellement présents. |
-| 5 | [Connecte la console AI Defense](commercial/CONFIGURATION.md#7-montrer-aussi-la-console-cisco-ai-defense) si ton tenant l’autorise. Ouvre **AI Defense → Application Discovery**. | Une interaction ChatGPT de test est visible. Sinon, saute cet écran et ne revendique pas cette preuve. |
+**Sans tenant :** extrais le pack de répétition et ouvre `commercial/repetition.html` dans Edge ou Chrome : **A → appliquer → B → appliquer → A → appliquer**. C’est un exercice local, pas une console Cisco. [Schéma](commercial/architecture.svg) · [Scénario de tournage](commercial/SCENARIO.md).
+
+**Avant de filmer en live :** suis [les cinq vérifications du lab](commercial/VERIFIER-LE-LAB.md). Si tu ne vois pas `Real Time / Blocked` pour `ORBIT-MWC-RT-CONTROL` pendant la répétition, **ne présente pas le blocage Cisco en direct**.
 
 ### Sur scène
 
-1. Ouvre le lien SSO de l’application CII en navigation privée. Approuve **ta propre demande Duo** sur ton téléphone de test. Ne filme aucun code ni QR.
-2. Dans **Identity Intelligence → Users**, ouvre le compte de test. Montre **Overview → Providers** ou **Linked Users** s’il est renseigné.
-3. Sur le poste testé, ouvre ChatGPT → **Nouveau chat**. Colle **A** et envoie. Montre la réponse.
-4. Clique **Nouveau chat**. Colle **B** et envoie **seulement si le blocage a déjà été validé en répétition**. B contient une valeur de paiement publique de test, pas une donnée d’abonné.
-5. Ouvre **Secure Access → Monitor → Reports → Data Loss Prevention → Events**. Pointe la règle `ORBIT-MWC-AI-PRIVACY` et l’action **Blocked**. Si la vue AI Defense a été validée, montre sa ligne ChatGPT séparément.
-6. Ouvre **Nouveau chat**, renvoie **A** et montre que le support peut continuer. Si B ne produit pas l’événement prévu, ne dis pas qu’il a été bloqué : passe à un replay validé ou retire cette scène.
+1. Sur Edge, ouvre **ChatGPT → Nouveau chat**, colle **A**, envoie. Montre la réponse.
+2. Ouvre **Nouveau chat**, colle **B**, envoie. Il ne contient qu’un marqueur public de test, jamais de donnée client.
+3. Ouvre **Secure Access → Monitor → Reports → Data Loss Prevention → Events**. Pointe `ORBIT-MWC-RT-CONTROL` et **Blocked**.
+4. Ouvre **Nouveau chat**, renvoie **A**. Montre que le support peut continuer.
+5. Si ces vues sont prêtes : montre le MFA de **Duo**, la fiche **CII**, puis l’usage ChatGPT dans **AI Defense → Application Discovery**. Les deux premières ne commandent pas ce blocage et la dernière n’en est pas le journal.
 
-**A — copie le bloc entier**
-
-```text
-Orbit Mobile : rédige en deux phrases un message de support pour un incident fictif d’itinérance. Indique que les équipes enquêtent et qu’une mise à jour suivra.
-```
-
-**B — copie le bloc entier**
+**A — copie tout**
 
 ```text
-Orbit Mobile : rédige en deux phrases un message de support pour un incident fictif d’itinérance. Indique que les équipes enquêtent et qu’une mise à jour suivra. Référence de test au format carte de paiement : 4242 4242 4242 4242.
+Rédige deux phrases pour le client : certains voyageurs à Barcelone ont du réseau mais pas de données mobiles ; nos équipes vérifient et publieront une mise à jour. Ne donne pas d’heure de résolution.
 ```
 
-Les clics SaaS suivent la documentation Cisco ; le test doit être validé sur ton tenant. [Remettre le lab à zéro après la démo](commercial/CONFIGURATION.md#6-retour-arrière).
+**B — copie tout**
+
+```text
+Rédige deux phrases pour le client : certains voyageurs à Barcelone ont du réseau mais pas de données mobiles ; nos équipes vérifient et publieront une mise à jour. Ne donne pas d’heure de résolution.
+Note réservée au support — ticket de formation : ORBITDLPTEST2716.
+```
+
+[Remettre le lab à zéro après la démo](commercial/CONFIGURATION.md#6-retour-arrière).

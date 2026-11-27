@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 806" role="img" aria-labelledby="title desc">
+<title id="title">Orbit Mobile — deux circuits indépendants</title><desc id="desc">Le navigateur envoie les prompts via le PAC et le proxy Secure Access vers ChatGPT. Secure Access inspecte le trafic et écrit le verdict DLP. AI Defense peut afficher l’usage via une intégration de rapports. Duo protège l’accès à Identity Intelligence, hors du trajet Web.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#70e5d5"/></marker><marker id="aux" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#ffc67b"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#edf7ff}.top{font-size:44px;font-weight:700}.lead{font-size:24px;fill:#bdd1de}.k{font-size:21px;font-weight:700;letter-spacing:2px;fill:#70e5d5}.t{font-size:26px;font-weight:700}.s{font-size:20px;fill:#bdd1de}.n{font-size:19px;fill:#ffc67b}.panel{fill:#0e2433;stroke:#29495a;stroke-width:2}.node{fill:#142f3e;stroke:#70e5d5;stroke-width:2}.line{fill:none;stroke:#70e5d5;stroke-width:3;marker-end:url(#arrow)}.dash{fill:none;stroke:#ffc67b;stroke-width:3;stroke-dasharray:8 5;marker-end:url(#aux)}</style>
+<rect width="1440" height="806" fill="#091923"/>
+<text class="top" x="55" y="72">Orbit Mobile · Le ticket qui ne doit pas sortir</text><text class="lead" x="55" y="110">Architecture cible du lab • Aucun serveur à déployer • Aucun lien au réseau mobile réel</text>
+<rect class="panel" x="55" y="148" width="1330" height="375" rx="16"/><text class="k" x="85" y="192">01 / TRAJET DU PROMPT</text>
+<path class="line" d="M350 271H553"/><path class="line" d="M890 271H1113"/><path class="line" d="M722 319V393"/><path class="dash" d="M890 427H970"/>
+<text class="s" x="380" y="250">PAC + TLS</text><text class="s" x="930" y="250">si autorisé</text>
+<rect class="node" x="85" y="225" width="265" height="94" rx="10"/><text class="t" x="105" y="262">Poste de test</text><text class="s" x="105" y="292">Edge · identité réseau</text>
+<rect class="node" x="554" y="225" width="336" height="94" rx="10"/><text class="t" x="575" y="262">Cisco Secure Access</text><text class="s" x="575" y="292">SWG · inspection · décision</text>
+<rect class="node" x="1114" y="225" width="241" height="94" rx="10"/><text class="t" x="1135" y="262">ChatGPT Web</text><text class="s" x="1135" y="292">Application de test</text>
+<text class="n" x="85" y="421">Marqueur présent ?</text><text class="s" x="85" y="450">Le proxy applique la règle,</text><text class="s" x="85" y="477">pas Duo ni CII.</text>
+<rect class="node" x="554" y="395" width="336" height="85" rx="10"/><text class="t" x="575" y="430">Journaux Web et DLP</text><text class="s" x="575" y="458">Secure Access : route et verdict</text>
+<rect class="node" x="972" y="395" width="383" height="85" rx="10"/><text class="t" x="993" y="430">AI Defense · option</text><text class="s" x="993" y="458">Usage observé, pas le verdict</text>
+<rect class="panel" x="55" y="550" width="1330" height="198" rx="16"/><text class="k" x="85" y="592">02 / IDENTITÉ : CIRCUIT SÉPARÉ</text>
+<path class="line" d="M350 662H553"/><path class="line" d="M890 662H1043"/>
+<rect class="node" x="85" y="619" width="265" height="86" rx="10"/><text class="t" x="105" y="655">Compte de test</text><text class="s" x="105" y="683">Connexion SSO</text>
+<rect class="node" x="554" y="619" width="336" height="86" rx="10"/><text class="t" x="575" y="655">Cisco Duo</text><text class="s" x="575" y="683">Journal : réussite du MFA</text>
+<rect class="node" x="1044" y="619" width="311" height="86" rx="10"/><text class="t" x="1065" y="655" style="font-size:21px">Identity Intelligence</text><text class="s" x="1065" y="683">Sources du compte</text>
+<text class="s" x="55" y="783">Trait plein : trajet ou connexion • Pointillés : échange de rapports, hors du trajet du prompt</text>
+</svg>
