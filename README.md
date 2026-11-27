@@ -1,5 +1,7 @@
 # Orbit Mobile · Une feature eSIM, quatre points de contrôle
 
+**[▶ STEP BY STEP — ouvre, clique, copie](STEP-BY-STEP.md)** · Les deux démos sur une seule page. Aucun PowerPoint nécessaire.
+
 ## Choisis ta démo
 
 | Démo | Téléchargement | Par où commencer |
