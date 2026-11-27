@@ -2,6 +2,8 @@
 
 **[▶ STEP BY STEP — ouvre, clique, copie](STEP-BY-STEP.md)** · Aucun PowerPoint nécessaire.
 
+**Monday delivery:** [English rehearsal checklist and word-for-word script for all four Cisco products](commercial/MONDAY.md).
+
 **Roaming :** [Scénario](commercial/SCENARIO.md) · [Schéma](commercial/architecture.svg) · [Vérifier le lab Cisco](commercial/VERIFIER-LE-LAB.md).
 
 ## Choisis ta démo
