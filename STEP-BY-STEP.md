@@ -31,6 +31,8 @@ Attends **`OK`** et **`Ready`**. Dans ce même terminal, colle **une commande à
 
 ## 2. Incident roaming — Cisco SaaS
 
+**Version opérationnelle avec activité de fond :** [ouvre le pack](commercial/operations/START-HERE.md), puis [alimente les consoles](commercial/operations/REAL-CONSOLES.md). Les six clics ci-dessous restent le contrôle minimal du blocage.
+
 À Barcelone, le téléphone d’un client capte, mais les données ne passent pas. Lina doit lui répondre. **A** ne contient que l’état public du réseau. **B** ajoute la note interne d’un ticket fictif. On veut bloquer la note, pas l’IA.
 
 **Sans tenant :** extrais le pack de répétition et ouvre `commercial/repetition.html` dans Edge ou Chrome : **A → appliquer → B → appliquer → A → appliquer**. C’est un exercice local, pas une console Cisco. [Schéma](commercial/architecture.svg) · [Scénario de tournage](commercial/SCENARIO.md).

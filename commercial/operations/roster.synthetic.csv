@@ -1,0 +1,9 @@
+demo_alias,role,site,provenance
+lina.care,Customer Care,Paris,SYNTHETIC — not a Cisco identity export
+marc.noc,NOC shift lead,Paris,SYNTHETIC — not a Cisco identity export
+yara.roaming,Roaming engineering,Madrid,SYNTHETIC — not a Cisco identity export
+tom.partner,Roaming partner liaison,Madrid,SYNTHETIC — not a Cisco identity export
+sara.b2b,Enterprise service desk,Paris,SYNTHETIC — not a Cisco identity export
+ines.billing,Billing operations,Paris,SYNTHETIC — not a Cisco identity export
+alex.field,Field coordination,Barcelona,SYNTHETIC — not a Cisco identity export
+sam.duty,Duty manager,Paris,SYNTHETIC — not a Cisco identity export

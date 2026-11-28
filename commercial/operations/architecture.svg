@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+<title id="title">Orbit — ce qui génère des données dans chaque produit</title><desc id="desc">La salle d’incident locale est fictive. Le navigateur passe par Secure Access vers l’IA publique. Un script distinct envoie six inspections à AI Defense. Des utilisateurs de test s’authentifient avec Duo ; les sources connectées alimentent Identity Intelligence de façon asynchrone.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#72e1ce"/></marker><marker id="dash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ffcf83"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#eef7fb}.title{font-size:42px;font-weight:bold}.head{font-size:27px;font-weight:bold}.body{font-size:22px;fill:#bdd0da}.label{font-size:20px;fill:#72e1ce;font-weight:bold}.warn{font-size:21px;fill:#ffcf83}.panel{fill:#112b38;stroke:#304e5b;stroke-width:2}.box{fill:#173743;stroke:#72e1ce;stroke-width:2}.flow{fill:none;stroke:#72e1ce;stroke-width:3;marker-end:url(#arrow)}.async{fill:none;stroke:#ffcf83;stroke-width:3;stroke-dasharray:8 6;marker-end:url(#dash)}</style>
+<rect width="1600" height="980" fill="#071820"/>
+<text class="title" x="50" y="65">Un décor crédible. Trois sources de preuve réelles.</text>
+<text class="body" x="50" y="110">OPEN-ME.html : historique et incident fictifs, aucun verdict Cisco. Les actions ci-dessous sont séparées.</text>
+<rect class="panel" x="50" y="145" width="1500" height="230" rx="12"/>
+<text class="label" x="75" y="183">1 / NAVIGATION ET PROMPTS</text>
+<path class="flow" d="M395 267H575"/><path class="flow" d="M1020 267H1190"/>
+<text class="body" x="424" y="247">PAC / SWG</text><text class="body" x="1043" y="247">si autorisé</text>
+<rect class="box" x="75" y="218" width="320" height="95" rx="8"/><text class="head" x="95" y="257">Navigateur de lab</text><text class="body" x="95" y="287">Pages et nouveaux chats</text>
+<rect class="box" x="575" y="218" width="445" height="95" rx="8"/><text class="head" x="595" y="257">Cisco Secure Access</text><text class="body" x="595" y="287">Inspection HTTPS · Real Time DLP</text>
+<rect class="box" x="1190" y="218" width="330" height="95" rx="8"/><text class="head" x="1210" y="257">ChatGPT Web</text><text class="body" x="1210" y="287">Application tierce de test</text>
+<text class="warn" x="75" y="348">Preuve : événement Web pour la route, événement DLP pour la décision. Le marqueur ne teste pas AI Guardrails.</text>
+<rect class="panel" x="50" y="395" width="1500" height="210" rx="12"/>
+<text class="label" x="75" y="433">2 / INSPECTION API — OPTION SI LICENCIÉE</text>
+<path class="flow" d="M395 505H575"/><path class="flow" d="M1020 505H1190"/>
+<rect class="box" x="75" y="460" width="320" height="88" rx="8"/><text class="head" x="95" y="496">Script local</text><text class="body" x="95" y="525">Six prompts de formation</text>
+<rect class="box" x="575" y="460" width="445" height="88" rx="8"/><text class="head" x="595" y="496">Cisco AI Defense</text><text class="body" x="595" y="525">Inspection API · politique du lab</text>
+<rect class="box" x="1190" y="460" width="330" height="88" rx="8"/><text class="head" x="1210" y="496">Réponse API brute</text><text class="body" x="1210" y="525">JSON reçu, sans ajout</text>
+<text class="warn" x="75" y="579">Ce trajet n’appelle pas de LLM. Pas de clé dans le navigateur. HTTP 200 ne veut pas dire « autorisé ».</text>
+<rect class="panel" x="50" y="625" width="1500" height="270" rx="12"/>
+<text class="label" x="75" y="663">3 / CONNEXIONS ET CONTEXTE D’IDENTITÉ</text>
+<path class="flow" d="M395 734H575"/><path class="async" d="M1020 734H1190"/>
+<rect class="box" x="75" y="690" width="320" height="88" rx="8"/><text class="head" x="95" y="726">Comptes de test</text><text class="body" x="95" y="755">Application SSO existante</text>
+<rect class="box" x="575" y="690" width="445" height="88" rx="8"/><text class="head" x="595" y="726">Duo et sources du lab</text><text class="body" x="595" y="755">MFA réel · identité de l’annuaire</text>
+<rect class="box" x="1190" y="690" width="330" height="88" rx="8"/><text class="head" x="1210" y="726" style="font-size:20px">Cisco Identity Intelligence</text><text class="body" x="1210" y="755">Sources du compte</text>
+<text class="body" x="75" y="818">Le journal Duo prouve la connexion. Les sources connectées alimentent CII de façon asynchrone.</text>
+<text class="warn" x="75" y="859">Pas de boucle MFA. Pas d’injection de logs fictifs. Aucun lien automatique entre ces identités et le verdict DLP n’est supposé.</text>
+<text class="body" x="50" y="946">Trait plein : action / réponse · Pointillés : ingestion · Tout se passe sur le lab, jamais sur les abonnés ou le réseau mobile.</text>
+</svg>

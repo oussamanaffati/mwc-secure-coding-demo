@@ -1,5 +1,7 @@
 # Monday: run the demo from this page
 
+**Updated operational version:** [Open the incident room](operations/START-HERE.md), [populate the real consoles](operations/REAL-CONSOLES.md), and use the [current filming script](operations/SHOW.md). The checklist below remains a product-reference aid.
+
 **On stage:** one browser, four tabs, no terminal and no policy changes. Open the [architecture](architecture.svg) and [copy-ready prompts A and B](../STEP-BY-STEP.md#2-incident-roaming--cisco-saas). Use licensed **test** tenants, not production or actual subscriber data.
 
 ## Rehearse first — in this order
